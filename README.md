@@ -1,2 +1,2 @@
-# recipe-book-all
+# Recipe Book Example
 
