@@ -1,0 +1,17 @@
+// Class for creating a Cooking Recipe
+public class CookingRecipe extends Recipe {
+     // Instance variables
+    private String stovePower;
+    
+    // Constructor
+    public BakingRecipe(String name, int power) {
+        super(name);
+        this.stovePower = power;
+    }
+
+    // Methods here...
+
+    public static void main(String[] args) {
+        
+    }
+}
