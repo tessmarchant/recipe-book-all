@@ -1,3 +1,4 @@
+// Class for creating an Ingredient
 public class Ingredient {
     // Instance variables
     private String ingredientName;
