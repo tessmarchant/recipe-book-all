@@ -4,7 +4,7 @@ public class CookingRecipe extends Recipe {
     private String stovePower;
     
     // Constructor
-    public BakingRecipe(String name, String power) {
+    public CookingRecipe(String name, String power) {
         super(name);
         this.stovePower = power;
     }
