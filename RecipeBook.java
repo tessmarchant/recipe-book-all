@@ -1,5 +1,6 @@
 import java.util.ArrayList;
 
+// Class for creating a Recipe Book
 public class RecipeBook {
     // Instance variables
     private ArrayList<Recipe> recipes;
