@@ -1,3 +1,4 @@
+// Class for creating a Recipe Ingredient
 public class RecipeIngredient extends Ingredient {
     // Instance variables
     private double quantity;
