@@ -1,3 +1,4 @@
+// Class for creating a Baking Recipe
 public class BakingRecipe extends Recipe {
      // Instance variables
     private int ovenTemp;
